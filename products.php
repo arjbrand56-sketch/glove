@@ -84,9 +84,9 @@
     <!-- JavaScript for Carousel -->
 <script>
     const imageList = [
-        '../images/motor2.jpg',
-        '../images/motor3.jpg',
-        '../images/motor1.jpg'
+        './images/motor2.jpg',
+        './images/motor3.jpg',
+        './images/motor1.jpg'
     ];
 
     let currentIndex = 0;
@@ -104,9 +104,9 @@
         productImage.src = imageList[currentIndex];
     });
     const imageList1 = [
-        '../images/mech2.jpg',
-        '../images/mech3.jpg',
-        '../images/mech1.jpg'
+        './images/mech2.jpg',
+        './images/mech3.jpg',
+        './images/mech1.jpg'
     ];
 
     let currentIndex1 = 0;
@@ -124,9 +124,9 @@
         productImage1.src = imageList1[currentIndex1];
     });
     const imageList2 = [
-        '../images/split2.jpg',
-        '../images/split3.jpg',
-        '../images/split1.jpg'
+        './images/split2.jpg',
+        './images/split3.jpg',
+        './images/split1.jpg'
     ];
 
     let currentIndex2 = 0;
