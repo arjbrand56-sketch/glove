@@ -30,7 +30,7 @@
                     <h1 class="text-light  mb-3"><i class="fa-solid fa-box-open me-2"></i> Our Products</h1>
                 </div>
                 <div class="col-md-2">
-                    <a href="index1.html" class="btn btn-outline-light">Back To Homepage</a>
+                    <a href="index.html" class="btn btn-outline-light">Back To Homepage</a>
                 </div>
             </div>
         <div class="row">
