@@ -71,7 +71,7 @@ if (isset($_POST['submit'])) {
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <title>Admin Page</title>
 </head>
-<body style="background-image: url(./images/bg2.jpg);background-repeat: no-repeat; background-size: 100% 100%; ">
+<body style="background-image: url(../images/bg2.jpg);background-repeat: no-repeat; background-size: 100% 100%; ">
     <div class="container-fluid mt-5 mb-5">
         <div class="container w-50 rounded text-light" style="box-shadow: 2px 5px 20px white;">
             <h2 class="text-center border-bottom mb-3 pb-3">Welcome to Admin Page</h2>

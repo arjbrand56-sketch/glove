@@ -49,7 +49,7 @@ if (isset($_POST['submit'])) {
     <h2 class="text-center text-light mb-4" id="contactus">Contact Us</h2>
     <div class="row g-4">
         <!-- Form Column -->
-        <div class="col-md-7" style="background-image: url(./images/bg2.jpg);background-repeat: no-repeat; background-size: 100% 100%;">
+        <div class="col-md-7" style="background-image: url(../images/bg2.jpg);background-repeat: no-repeat; background-size: 100% 100%;">
             <div class="contact-form text-light p-3">
                 <form method="POST" action="">
                     <div class="mb-3">

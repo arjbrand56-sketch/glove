@@ -38,12 +38,12 @@
             <div class="col-md-4 border-end">
     <div class="image-carousel d-flex align-items-center mb-3 ">
         <button id="prevBtn" class="arrow-btn">&#10094;</button>
-        <img id="cakeimg" class="img-fluid" src="./images/items1.jpg"style="width:23rem; height:18.5rem;" >
+        <img id="cakeimg" class="img-fluid" src="../images/motor1.jpg"style="width:23rem; height:18.5rem;" >
         <button id="nextBtn" class="arrow-btn">&#10095;</button>
     </div>
 
-    <h3 class="text-light mt-4" style="font-family: 'Poiret One', cursive;">Chocalate + PineApple Cakes</h3>
-    <span class="fs-4" style="font-family: 'Jost', sans-serif; color: rgb(229, 191, 74);">$56.00</span>
+    <h3 class="text-light mt-4" style="font-family: 'Poiret One', cursive;">Vehicle Gloves</h3>
+    <span class="fs-4" style="font-family: 'Jost', sans-serif; color: rgb(229, 191, 74);">$40.00</span>
     <br>
     <a href="#" class="btn btn-outline-light mt-3">
         <i class="fa-solid fa-cart-plus me-2"></i>Order Now
@@ -53,12 +53,12 @@
             <div class="col-md-4 border-end">
     <div class="image-carousel d-flex align-items-center mb-3 " >
         <button id="prevBtn1" class="arrow-btn">&#10094;</button>
-        <img id="pasteryimg" class="img-fluid" src="./images/pastery1.jpg" style="width:23rem; height:18.5rem;" >
+        <img id="pasteryimg" class="img-fluid" src="../images/mech1.jpg" style="width:23rem; height:18.5rem;" >
         <button id="nextBtn1" class="arrow-btn">&#10095;</button>
     </div>
 
-    <h3 class="text-light mt-4" style="font-family: 'Poiret One', cursive;">Pastery</h3>
-    <span class="fs-4" style="font-family: 'Jost', sans-serif; color: rgb(229, 191, 74);">$26.00</span>
+    <h3 class="text-light mt-4" style="font-family: 'Poiret One', cursive;">Mechanics Gloves</h3>
+    <span class="fs-4" style="font-family: 'Jost', sans-serif; color: rgb(229, 191, 74);">$36.00</span>
     <br>
     <a href="#" class="btn btn-outline-light mt-3">
         <i class="fa-solid fa-cart-plus me-2"></i>Order Now
@@ -68,12 +68,12 @@
             <div class="col-md-4 border-end">
     <div class="image-carousel d-flex align-items-center mb-3 " style="width:23rem;">
         <button id="prevBtn2" class="arrow-btn">&#10094;</button>
-        <img id="coffeeimg" class="img-fluid" src="./images/coffee1.jpg"  style="width:23rem; height:18.5rem;" >
+        <img id="coffeeimg" class="img-fluid" src="./images/split1.jpg"  style="width:23rem; height:18.5rem;" >
         <button id="nextBtn2" class="arrow-btn">&#10095;</button>
     </div>
 
-    <h3 class="text-light mt-4" style="font-family: 'Poiret One', cursive;">Coffee</h3>
-    <span class="fs-4" style="font-family: 'Jost', sans-serif; color: rgb(229, 191, 74);">$20.00</span>
+    <h3 class="text-light mt-4" style="font-family: 'Poiret One', cursive;">Split Gloves</h3>
+    <span class="fs-4" style="font-family: 'Jost', sans-serif; color: rgb(229, 191, 74);">$24.00</span>
     <br>
     <a href="#" class="btn btn-outline-light mt-3">
         <i class="fa-solid fa-cart-plus me-2"></i>Order Now
@@ -84,9 +84,9 @@
     <!-- JavaScript for Carousel -->
 <script>
     const imageList = [
-        './images/motor2.jpg',
-        './images/motor3.jpg',
-        './images/motor1.jpg'
+        '../images/motor2.jpg',
+        '../images/motor3.jpg',
+        '../images/motor1.jpg'
     ];
 
     let currentIndex = 0;
@@ -104,9 +104,9 @@
         productImage.src = imageList[currentIndex];
     });
     const imageList1 = [
-        './images/mech2.jpg',
-        './images/mech3.jpg',
-        './images/mech1.jpg'
+        '../images/mech2.jpg',
+        '../images/mech3.jpg',
+        '../images/mech1.jpg'
     ];
 
     let currentIndex1 = 0;
@@ -124,9 +124,9 @@
         productImage1.src = imageList1[currentIndex1];
     });
     const imageList2 = [
-        './images/split2.jpg',
-        './images/split3.jpg',
-        './images/split1.jpg'
+        '../images/split2.jpg',
+        '../images/split3.jpg',
+        '../images/split1.jpg'
     ];
 
     let currentIndex2 = 0;
